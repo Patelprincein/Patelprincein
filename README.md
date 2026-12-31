@@ -11,7 +11,7 @@
 
 I am an honors Computer Science co-op student at the **University of New Brunswick** (3.7 GPA, Dean's List) specializing in application security, penetration testing, and secure networking architectures. I focus on building security assessment pipelines, automating infrastructure audits, and designing Zero Trust access control systems.
 
-*   💼 **Co-op/Internship Objective:** Seeking Junior Security Analyst, Pentesting, or SOC Internships starting Summer/Fall.
+*   💼 **Job Objective:** Seeking Junior Security Analyst, Pentesting, or SOC Jobs starting Summer/Fall 2027.
 *   📫 **Contact:** [patelprince.in@gmail.com](mailto:patelprince.in@gmail.com) | [+1 (437) 661-5587](tel:+14376615587)
 *   📍 **Location:** Fredericton, NB, Canada (Open to remote)
 *   🔗 **Connect:** [LinkedIn Profile](https://linkedin.com/in/PatelPrinceIn) | [Portfolio Website](https://patelprincein.github.io/)
